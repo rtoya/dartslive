@@ -1,0 +1,11 @@
+{
+  "name": "@darts/game-territory",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "dependencies": {
+    "@darts/board-core": "workspace:*",
+    "@darts/game-engine": "workspace:*"
+  }
+}

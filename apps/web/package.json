@@ -1,0 +1,29 @@
+{
+  "name": "@darts/web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@darts/board-core": "workspace:*",
+    "@darts/board-simulator": "workspace:*",
+    "@darts/dartslive-home-sdk": "workspace:*",
+    "@darts/game-engine": "workspace:*",
+    "@darts/game-territory": "workspace:*",
+    "@darts/ui": "workspace:*",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "zustand": "^5.0.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.0"
+  }
+}

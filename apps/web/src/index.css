@@ -1,0 +1,10 @@
+@import 'tailwindcss';
+
+body {
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, 'Hiragino Sans', sans-serif;
+}
+.arcade {
+  text-shadow: 0 0 12px currentColor;
+  letter-spacing: 0.08em;
+}
